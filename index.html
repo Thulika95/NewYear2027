@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little New Year Letter ♡</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Homemade+Apple&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating background decorations -->
+    <div class="floating-decorations" aria-hidden="true">
+        <span>♡</span>
+        <span>✦</span>
+        <span>♥</span>
+        <span>✧</span>
+        <span>♡</span>
+        <span>⋆</span>
+        <span>✦</span>
+        <span>♥</span>
+        <span>✧</span>
+        <span>♡</span>
+    </div>
+
+    <main class="container">
+
+        <!-- First Screen -->
+        <section class="cover" id="cover">
+
+            <h1 class="cover-title">
+                A little letter<br>
+                for you ♡
+            </h1>
+
+            <button class="open-button" id="openBtn" type="button">
+                A wish for you ♡
+            </button>
+
+        </section>
+
+        <!-- Letter Screen -->
+        <section id="letterScreen" hidden>
+
+            <div class="paper">
+
+                <div class="paper-heading">
+                    <span>A NEW YEAR LETTER</span>
+                    <span>01.01.2027</span>
+                </div>
+
+                <div class="decoration">❧</div>
+
+                <h2>Happy New Year 2027!</h2>
+
+                <p id="greeting" class="greeting"></p>
+
+                <div id="message" class="message"></div>
+
+                <p id="signoff" class="signoff"></p>
+
+                <p class="heart">♡</p>
+
+                <div class="paper-footer">
+                    MAY THIS YEAR BE KIND TO YOU
+                </div>
+
+            </div>
+
+            <button id="replayBtn" type="button">
+                Read again ↺
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
